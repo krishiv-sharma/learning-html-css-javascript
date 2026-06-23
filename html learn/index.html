@@ -33,5 +33,122 @@
     <!--big,small-->
     <big>i whispered-</big>
     <small>hey!</small>
+    <!--horizontal ruler-->
+    <hr>
+    <hr>
+    <!--subscript and supersript-->
+    <p>A<sub>B</sub>C</p>
+    <p>A<sup>B</sup>C</p>
+    <!--to count spaces and new line-->
+    <pre>I am
+        incredible,
+                     i think?
+    </pre>
+    <!--semantic tags-->
+    <a href="/3.html">semantic tags</a>
+    <br>
+    <!--to open link in new tabs & clickable image-->
+    <a href="/2.html" target="_main">new tab that is blank</a>
+    <br>
+    <p>click the image</p>
+    <a href="/2.html"><img src="/67.jpg" alt="123" height="100"></a>
+    <!--non sementic tags-->
+    <div><p>div tag will take the whole width of the screen </p></div>
+    <!--div is a block element(takes the whole width eg-<p>,<h1>). Inline only take space where text exist-->
+    <!--span is a inline container. other eg-img,a-->
+    <span>bye</span>
+    <!--lists- ordered & unordered-->
+    <ul>
+        <li>a</li>
+        <li>b</li>
+        <li>c</li>
+    </ul>
+    <ol>
+        <li>a</li>
+                  <ul>
+                    <li>1</li>
+                    <li>2</li>
+                    <li>3</li>
+                  </ul>
+        <li>b</li>
+        <li>c</li>
+    </ol>
+    <hr>
+    <!--tables-->
+    <!--thead and tbody used to wrap text(check inspect)-->
+    <table>
+        <caption>sample table</caption>
+        <thead>
+        <tr>
+            <th><h3>name</h3></th>
+            <th><h3>age</h3></th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>abcdefg</td>
+            <td>44</td>
+        </tr>
+        </tbody>
+        
+    </table>
+    <!--colspan-one header for two columns-->
+    <table>
+        <caption>sample table</caption>
+        <thead>
+        <tr>
+            <th colspan="2"><h3>name</h3></th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>abcdefg</td>
+            <td>44</td>
+        </tr>
+        </tbody>
+        
+    </table>
+    <hr>
+    <!--forms are used for data input(action.php is not defined)-->
+    <!--lables are used for audio dictation and radio buttons(makes whole text a button)-->
+    <form action="/action.php">
+        input:<input type="number" placeholder="enter roll no.">
+        <br>
+        <br>
+        pasword:<input type="password" placeholder="*********">
+        <br>
+        <label for="a">
+        <input type="radio" value="123" name="abc" id="a">123
+        </label>
+        <label for="b">
+        <input type="radio" value="456" name="abc" id="b">456
+        </label>
+        <!--check boxes can select multiple at a time-->
+        <br><br>
+        <label for="c">
+        <input type="checkbox" value="first" name="123" id="c">first
+        </label>
+        <label for="d">
+        <input type="checkbox" value="second" name="123" id="d">second
+        </label>
+        <!--name is a group and id is the roll no of the items in that grp(id needs to be unique across grps)-->
+        <br>
+        <textarea name="feedback" id="e" placeholder="used to take multipe lines" rows="20" cols="100">feedback
+        </textarea>
+        <br>
+        <select name="number" id="f">
+            <option value="0">select number</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+        </select>
+        <br><br>
+        <input type="submit" value="submit">
+    </form>
+    <!--iframe is ued to run websites within your webpage-->
+    <iframe src="https://www.wikipedia.org/" height="400" width="800"></iframe>
+    <video src="/rec.mov" height="400" width="800" controls></video>
 </body>
 </html>
